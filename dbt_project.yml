@@ -14,3 +14,12 @@ analysis-paths: ["analyses"]
 clean-targets:
   - "target"
   - "dbt_packages"
+
+vars:
+  agent_eval_timeout_seconds: 1800
+
+  agent_eval_thresholds:
+    answer_correctness: 0.95
+    logical_consistency: 0.90
+    tool_selection_accuracy: 0.90
+    tool_execution_accuracy: 0.95  

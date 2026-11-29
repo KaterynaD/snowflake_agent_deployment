@@ -14,6 +14,9 @@ analysis-paths: ["analyses"]
 clean-targets:
   - "target"
   - "dbt_packages"
+  
+on-run-start:
+  - "{{ fetch_agent_deployment_repo() }}"  
 
 vars:
   agent_eval_timeout_seconds: 1800

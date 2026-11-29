@@ -1,0 +1,38 @@
+version: 2
+
+sources:
+  - name: common
+    database: DW
+    schema: COMMON
+    tables:
+      - name: dim_account
+        identifier: DIM_ACCOUNT
+        description: Conformed account and organization (schools, districts) dimension.
+        
+      - name: dim_account_metrics
+        identifier: DIM_ACCOUNT_METRICS
+        description: Aggregated account-level business metrics.        
+
+      - name: dim_month
+        identifier: DIM_MONTH
+        description: Shared fiscal-year and school-year calendar.
+
+  - name: revenue
+    database: DW
+    schema: REVENUE
+    tables:
+      - name: vw_fact_arr
+        identifier: VW_FACT_ARR
+        description: Prepared monthly ARR balances per account.
+
+      - name: vw_fact_booking
+        identifier: VW_FACT_BOOKING
+        description: Prepared monthly booking activity per account.
+
+  - name: usage
+    database: DW
+    schema: USAGE
+    tables:
+      - name: vw_fact_product_usage
+        identifier: VW_FACT_PRODUCT_USAGE
+        description: Preaggregated product usage snapshots per school/account.

@@ -1,6 +1,6 @@
 ---
 name: financial-metric-interpretation
-description: Interpret business questions about ARR and choose the right view—Preliminary for the current ARR position and near-term outlook, True for operationally confirmed ARR, and Backdated for retrospective contractual-period reporting. Also explain ARR versus bookings, fiscal periods, renewals, and why monthly ARR snapshots cannot be summed. Use even when the user does not explicitly mention an ARR type, such as "Where do we stand now?", "What is confirmed?", or "What did prior months look like after corrections?"
+description: Interpret business questions about ARR and choose the right view—Preliminary for the current ARR position and near-term outlook, True for operationally confirmed ARR, and Backdated for retrospective contractual-period reporting. Also explain ARR versus bookings, fiscal periods, renewals, and why monthly ARR snapshots cannot be summed. Use even when the user does not explicitly mention an ARR type, such as "Where do we stand now?", "What is confirmed?", or "What did prior months look like after corrections?" 
 ---
 
 # Financial Metric Interpretation

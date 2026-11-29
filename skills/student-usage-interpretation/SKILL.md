@@ -12,7 +12,7 @@ Explain learning-product adoption accurately without double counting students or
 - **Distinct students reached:** Number of unique students with usage in the relevant cumulative school-year snapshot. It is not school enrollment or license provisioning.
 - **Launch events:** A count of student activity launches. A student may launch more than once. Launches are not distinct students.
 - **School-year-to-date:** Usage metrics accumulate since July, with snapshots at the end of reporting months. Do not add successive cumulative snapshots.
-- **Product and grade categories:** May overlap. An explicit `(All)` row represents the precomputed total; do not add category breakdowns or substitute a differently named category such as `All Students`.
+- **Product and grade categories:** May overlap. An explicit `(All)` row represents the precomputed total; do not add category breakdowns or substitute a differently named category such as `All Students` .
 
 ## Workflow
 1. Use **Student Engagement & Product Usage** (`DW.USAGE.PRODUCT_USAGE`) to retrieve governed metrics.

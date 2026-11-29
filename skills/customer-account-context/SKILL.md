@@ -1,6 +1,6 @@
 ---
 name: customer-account-context
-description: Interpret educational SaaS account hierarchies, customer identity, commercial payers, and state-initiative product access. Use when a user asks whether a specific account is a customer, who pays for a school or district's usage, why an account has usage but no ARR, how accounts relate to ultimate-parent customers, or what STATE_INITIATIVE means.
+description: Interpret educational SaaS account hierarchies, customer identity, commercial payers, and state-initiative product access. Use when a user asks whether a specific account is a customer, who pays for a school or district's usage, why an account has usage but no ARR, how accounts relate to ultimate-parent customers or what STATE_INITIATIVE means.
 ---
 
 # Customer and Account Business Context

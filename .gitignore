@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# dbt
+target/
+dbt_packages/
+dbt_internal_packages/
+logs/
+.user.yml
+
+# Credentials
+profiles.yml
+.env
+.env.*
+*.pem
+*.p8
+*.key
+
+# IDE
+.vscode/

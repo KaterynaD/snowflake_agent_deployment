@@ -26,27 +26,21 @@ fi
 echo "Deploying release: $RELEASE_SHA"
 
 if [[ -f packages.yml || -f dependencies.yml ]]; then
-    dbt deps --profiles-dir ci
+    dbt deps
 fi
 
 echo "Starting QA build"
 
-dbt build \
-    --target qa \
-    --profiles-dir ci \
-    --vars "$DBT_VARS"
+dbt build --target qa --vars "$DBT_VARS"
 
 echo "QA passed. Starting PROD deployment."
 
 git fetch origin main
 git merge-base --is-ancestor origin/main "$RELEASE_SHA"
 
-dbt build \
-    --target prod \
-    --profiles-dir ci \
-    --vars "$DBT_VARS"
+dbt build --target prod --vars "$DBT_VARS"
 
-echo "PROD passed. Promoting the tested QA commit to main."
+echo "PROD passed. Promoting QA commit to main."
 
 git push origin "$RELEASE_SHA:refs/heads/main"
 

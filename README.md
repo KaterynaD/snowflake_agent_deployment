@@ -115,7 +115,7 @@ At execution time the materialization:
 
 1. Resolves the model's target table relation using its database, schema, and alias.
 2. Runs pre-hooks, which may create prerequisite objects or ensure the output table exists.
-3. Executes the compiled model SQL with `run_query()`  in this project, a stored procedure call.
+3. Executes the compiled model SQL with `run_query()` in this project, a stored procedure call.
 4. Executes a lightweight `SELECT 1` in the dbt `main` statement block.
 5. Runs post-hooks, calls dbt grant and documentation helpers, commits through the adapter, and returns the target relation to dbt.
 
@@ -188,7 +188,7 @@ This distinction is important: the materialization executes the SQL written in e
 
 ### Background and design evolution
 
-- [Stored Procedures in dbt: If You Really Want To Here's How](https://medium.com/@drogaieva/stored-procedures-in-dbt-if-you-really-want-to-heres-how-596bbc85a744)  the original `sql_runner` pattern and procedural models in dbt.
+- [Stored Procedures in dbt: If You Really Want To Here's How](https://medium.com/@drogaieva/stored-procedures-in-dbt-if-you-really-want-to-heres-how-596bbc85a7440 the original `sql_runner` pattern and procedural models in dbt.
 - [Stored Procedures in dbt: Putting Everything Together for CI/CD](https://medium.com/@drogaieva/stored-procedures-in-dbt-putting-everything-together-for-ci-cd-d8d6b69f5b4d) extending the pattern with versioned DDL, macros, deployment hooks, and CI/CD.
 
 The present project generalizes those ideas from warehouse transformations to AI infrastructure.

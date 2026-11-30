@@ -188,7 +188,7 @@ This distinction is important: the materialization executes the SQL written in e
 
 ### Background and design evolution
 
-- [Stored Procedures in dbt: If You Really Want To Here's How](https://medium.com/@drogaieva/stored-procedures-in-dbt-if-you-really-want-to-heres-how-596bbc85a7440 the original `sql_runner` pattern and procedural models in dbt.
+- [Stored Procedures in dbt: If You Really Want To Here's How](https://medium.com/@drogaieva/stored-procedures-in-dbt-if-you-really-want-to-heres-how-596bbc85a744) the original `sql_runner` pattern and procedural models in dbt.
 - [Stored Procedures in dbt: Putting Everything Together for CI/CD](https://medium.com/@drogaieva/stored-procedures-in-dbt-putting-everything-together-for-ci-cd-d8d6b69f5b4d) extending the pattern with versioned DDL, macros, deployment hooks, and CI/CD.
 
 The present project generalizes those ideas from warehouse transformations to AI infrastructure.
